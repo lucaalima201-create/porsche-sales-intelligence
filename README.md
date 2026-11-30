@@ -6,26 +6,16 @@ Dashboard com identidade visual **dark premium** em **HTML único** com **HTML5 
 
 - Filtros: **modelo Porsche, ano-modelo, cidade, pagamento, ano inicial e ano final da venda**.
 - **KPIs:** quantidade de vendas, receita em USD, ticket médio em USD e cidades ativas.
-- **Pergunta 1:** quais modelos mais são vendidos por cidade? Gráfico em Canvas com opção de agrupar por família ou versão exata.
-- **Pergunta 2:** qual ano-modelo mais saiu no período selecionado? Canvas vertical com ano-modelo e seletores independentes para ano da venda.
-- **Pergunta 3:** quais veículos aparecem mais em cada cidade? Card com empates e avisos de amostra pequena; lista clicável de cidades.
+
 - Gráfico de rosca do mix de famílias em Canvas, tabela de registros paginada e exportação CSV.
-- Os gráficos são desenhados em HTML5 Canvas. Dependências de JavaScript: **nenhuma**. A foto real do Porsche 718 Cayman GT4 RS vermelho/preto e as fontes web dependem de conexão com a internet, mas gráficos/dados/filtros não.
 
 ## Dados e limites
 
 - Base sanitizada utilizada nas versões anteriores do projeto; **100 registros**, com datas entre 2024–2027 e **24 datas não informadas**.
 - Algumas vendas têm datas posteriores a novembro de 2026; portanto, a base é de **estudo** e não deve ser anunciada como relatório real de vendas históricas.
-- Todos os valores são **USD** e as cidades são dos **Estados Unidos**, não do Brasil.
-- Sem filtro de período, as 24 vendas sem data entram no total; ao aplicar filtros pelo *ano da venda*, são excluídas porque não há ano verificável.
+
 - Ano-modelo e ano da venda são dimensões diferentes.
 - Muitas cidades têm uma ou duas vendas: os insights representam a frequência *dentro da amostra*, não preferência comprovada de mercado.
-
-## Como abrir e publicar
-
-1. Abra `index.html` no navegador (os filtros e gráficos funcionam mesmo offline; imagem hero e fontes podem não carregar sem internet).
-2. Para publicar, substitua somente o `index.html` na raiz da branch `main` do [repositório do projeto](https://github.com/lucaalima201-create/porsche-sales-intelligence). Confira o arquivo antigo antes de substituir.
-3. O GitHub Pages seguirá usando o mesmo URL: https://lucaalima201-create.github.io/porsche-sales-intelligence/
 
 ## Crédito e fontes de referência
 
@@ -47,8 +37,6 @@ Dashboard com identidade visual **dark premium** em **HTML único** com **HTML5 
 - Tema escuro aplicado **a todo o site**: navegação, seções, painéis, KPIs, filtros, tabela, ranking, rodapé e cores internas dos três gráficos Canvas.
 - Cores dominantes: preto profundo (`#080a0e`), grafite (`#171b22`) e vermelho esportivo (`#ec2948`) em pequenos destaques.
 - Capa: tentativa progressiva de carregar imagem de alta resolução do Porsche 718 Cayman GT4 RS vermelho/preto via Porsche Finder (`3840`, `2560`, `1920`), evitando aceitar miniaturas inferiores a 1600 px como se fossem HD.
-- Quando a Porsche Finder não serve fotos maiores, o sistema tenta uma imagem real alternativa de resolução alta de [Collecting Cars](https://collectingcars.com/for-sale/2023-porsche-718-cayman-gt4-rs-2) e [Porsche Newsroom](https://newsroom.porsche.com/en_AU/2023/products/porsche-718-cayman-gt4-rs-product-highlights-30846.html). A miniatura Porsche Finder de 960 px é recurso de emergência. Todas as fotos são externas e sujeitos a licenças/direitos dos respectivos titulares.
-- A imagem externa não pôde ser carregada no navegador de teste local (restrição de rede), então é importante conferir a nitidez na versão publicada.
 
 ### Publicação
 
